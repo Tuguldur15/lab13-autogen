@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0
+rootdir: /Users/tuguldur/lab13-autogen
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1, cov-7.1.0, hypothesis-6.170.36
+collected 3 items
+
+tests_ai1/test_calc.py ..F                                               [100%]
+
+=================================== FAILURES ===================================
+____________________________ test_total_score_valid ____________________________
+
+    def test_total_score_valid():
+        assert total_score(10, 40, 10, 10, 30) == 100
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc.py:29: Failed
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.16-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      6     30      6    83%   47, 56, 61, 63, 65, 67
+-----------------------------------------------------
+TOTAL        39      6     30      6    83%
+Coverage JSON written to file results/cov-ai1-after.json
+=========================== short test summary info ============================
+FAILED tests_ai1/test_calc.py::test_total_score_valid - Failed: DID NOT RAISE...
+========================= 1 failed, 2 passed in 0.05s ==========================
