@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0
+rootdir: /Users/tuguldur/lab13-autogen
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1, cov-7.1.0, hypothesis-6.170.36
+collected 6 items
+
+tests_hypothesis/test_properties.py ......                               [100%]
+
+============================== 6 passed in 0.16s ===============================
