@@ -1,4 +1,4 @@
-from hypothesis import given, strategies as st
+from hypothesis import example, given, strategies as st
 import pytest
 import calc
 
@@ -46,6 +46,21 @@ def test_scholarship_range_and_violation(gpa_val, credits, has_violation):
 
 
 # 5. Алдааны гэрээ — талбар бүрд спекийн мужаас гадуур утга өгөхөд ValueError гарах ёстой
+@pytest.mark.xfail(
+    strict=True,
+    reason="Seeded bug: calc.total_score allows lab up to 50 instead of spec 0..40",
+)
+@example(
+    field="lab",
+    bad_low=-1,
+    bad_high=1,
+    go_high=True,
+    att=0,
+    lab=0,
+    q1=0,
+    q2=0,
+    exam=0,
+)
 @given(
     field=st.sampled_from(["att", "lab", "quiz1", "quiz2", "exam"]),
     bad_low=st.integers(min_value=-50, max_value=-1),
