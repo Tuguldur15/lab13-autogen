@@ -7,13 +7,4 @@ collected 6 items
 
 tests_hypothesis/test_properties.py ....x.                               [100%]
 
-================================ tests coverage ================================
-______________ coverage: platform darwin, python 3.12.16-final-0 _______________
-
-Name      Stmts   Miss Branch BrPart  Cover   Missing
------------------------------------------------------
-calc.py      39      7     30      7    80%   24, 41, 47, 61, 63, 65, 67
------------------------------------------------------
-TOTAL        39      7     30      7    80%
-Coverage JSON written to file results/cov-hypothesis.json
-========================= 5 passed, 1 xfailed in 0.23s =========================
+========================= 5 passed, 1 xfailed in 0.13s =========================
